@@ -1,1 +1,1 @@
-export const serverURL = 'https://rbuilder-backend-6ujo.onrender.com';
+export const serverURL = 'https://resume-backend-m9zi.onrender.com'
